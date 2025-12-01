@@ -12,7 +12,7 @@ const itemPrices: number[] = new Array(numItems);
 
 // user input loop
 for (let i = 0; i < numItems; i++) {
-  const name = prompt(`Enter the name of item ${i + 1}: `) ?? "";
+  const name = prompt(`Enter the name of item ${i + 1}: `) || "";
   const price = Number(prompt(`Enter the price of '${name}': `));
 
   itemNames[i] = name;
